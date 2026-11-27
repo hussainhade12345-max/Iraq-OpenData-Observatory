@@ -1,0 +1,31 @@
+
+name: Validate Iraq Open Data
+
+on:
+  push:
+    paths:
+      - "data/processed/**"
+      - "scripts/**"
+      - ".github/workflows/validate-data.yml"
+  pull_request:
+    paths:
+      - "data/processed/**"
+      - "scripts/**"
+      - ".github/workflows/validate-data.yml"
+
+jobs:
+  validate-governorates:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate governorates dataset
+        run: python scripts/validate_governorates.py
+        
