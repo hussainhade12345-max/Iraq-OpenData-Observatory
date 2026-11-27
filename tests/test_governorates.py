@@ -42,3 +42,11 @@ def test_halabja_is_included():
 
     assert "حلبجة" in names
     
+def test_all_governorate_records_have_complete_names():
+    with DATA_FILE.open(encoding="utf-8-sig", newline="") as file:
+        rows = list(csv.DictReader(file))
+
+    for row in rows:
+        assert row["governorate_name_ar"].strip()
+        assert row["governorate_name_en"].strip()
+        
