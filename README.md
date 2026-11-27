@@ -2,12 +2,6 @@
 
 An Open-Source Initiative for Iraqi Data, Research, and Public Information
 
-""Status" (https://img.shields.io/badge/Status-Early%20Development-orange)"
-""Language" (https://img.shields.io/badge/Language-Python-blue)"
-""Focus" (https://img.shields.io/badge/Focus-Open%20Data-green)"
-""Country" (https://img.shields.io/badge/Country-Iraq-red)"
-""License" (https://img.shields.io/badge/License-MIT-yellow.svg)" (LICENSE)
-
 Iraq OpenData Observatory (IOO) is an independent open-source initiative dedicated to collecting, organizing, documenting, analyzing, and visualizing publicly available data about Iraq.
 
 The project's long-term vision is to establish an accessible and reliable data infrastructure that supports researchers, students, developers, journalists, and anyone interested in understanding Iraq through evidence and data.
