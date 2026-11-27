@@ -1,0 +1,66 @@
+Contributing to Iraq OpenData Observatory
+
+Thank you for your interest in contributing to the Iraq OpenData Observatory (IOO).
+
+Our goal is to make publicly available Iraqi data more accessible, organized, reliable, and useful for research and analysis.
+
+Ways to Contribute
+
+You can contribute by:
+
+- Identifying reliable public data sources about Iraq.
+- Suggesting new datasets.
+- Improving data documentation.
+- Writing Python scripts for data processing.
+- Performing statistical analysis.
+- Developing data visualizations.
+- Reporting bugs and suggesting improvements.
+
+Contribution Guidelines
+
+Please follow these principles:
+
+1. Ensure that submitted data comes from identifiable and reliable sources.
+2. Include the original source and relevant publication dates.
+3. Clearly distinguish official statistics from estimates.
+4. Do not submit private, confidential, or personally identifiable information.
+5. Keep code readable, documented, and reproducible.
+6. Include tests when introducing new functionality.
+
+Reporting Issues
+
+Use GitHub Issues to report bugs, suggest features, or recommend new datasets.
+
+Please provide enough information to reproduce technical problems.
+
+Submitting Changes
+
+1. Fork the repository.
+2. Create a separate branch for your changes.
+3. Make your changes and document them.
+4. Run relevant tests.
+5. Submit a Pull Request describing your contribution.
+
+Dataset Contributions
+
+Every dataset contribution should include, where available:
+
+- Dataset name.
+- Original source.
+- Geographic coverage.
+- Publication or collection date.
+- Data format.
+- License or usage restrictions.
+- Known limitations.
+
+Community Standards
+
+We welcome respectful collaboration from developers, researchers, students, and open-data enthusiasts.
+
+All contributions should support transparency, accuracy, responsible data use, and the project's long-term mission.
+
+Thank you for helping make Iraqi public data more accessible.
+
+Iraq OpenData Observatory (IOO)
+
+Open Data. Better Research. A Better Understanding of Iraq.
