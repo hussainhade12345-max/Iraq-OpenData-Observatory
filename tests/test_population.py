@@ -12,7 +12,7 @@ DATA_FILE = (
 
 def load_population_data():
     with DATA_FILE.open(encoding="utf-8-sig", newline="") as file:
-        return list(csv.DictReader(file, delimiter="\t"))
+        return list(csv.DictReader(file, delimiter=","))
 
 
 def test_population_dataset_has_18_records():
