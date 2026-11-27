@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this project in your research, please cite it using the metadata below."
+title: "Iraq OpenData Observatory"
+abstract: "An open-source initiative dedicated to collecting, organizing, documenting, analyzing, and visualizing publicly available data about Iraq."
+authors:
+
+- family-names: "Hamza"
+  given-names: "Hussein Hadi"
+  affiliation: "Independent Open-Source Research Initiative"
+  type: software
+  license: MIT
+  repository-code: "https://github.com/hussainhade12345-max/Iraq-OpenData-Observatory"
